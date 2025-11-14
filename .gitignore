@@ -1,0 +1,12 @@
+# Environment
+.venv/
+
+# Large data files
+data/bronze/support_tickets.jsonl
+*.jsonl
+*.csv
+*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
