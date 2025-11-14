@@ -1,0 +1,6 @@
+pandas>=2.0.0
+python-dotenv>=1.0.0
+prefect>=2.14.0
+azure-storage-blob>=12.19.0
+pyarrow>=15.0.0
+fastparquet>=2024.0.0

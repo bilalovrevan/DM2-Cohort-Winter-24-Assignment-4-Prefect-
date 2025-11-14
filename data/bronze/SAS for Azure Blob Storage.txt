@@ -1,0 +1,3 @@
+SAS URL:
+
+https://jafshop.blob.core.windows.net/jafshop-tickets-jsonl?sp=r&st=2025-10-30T08:00:45Z&se=2025-11-15T16:15:45Z&sv=2024-11-04&sr=c&sig=2vTCCxUNJMFN6rDAWMxtjhEUZuhtLSma%2BQ7lGQBEcnY%3D
